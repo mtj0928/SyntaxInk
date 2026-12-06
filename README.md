@@ -1,6 +1,6 @@
 # SyntaxInk
 
-A syntax highlighter for Swift.
+A syntax highlighter for Swift source code through Swift 6.4.
 
 The package has capability to highlight various languages, but only Swift is supported for now.
 
@@ -79,5 +79,5 @@ let package = Package(
 ```
 
 ## Support Environment
-- Swift 6.0+
+- Swift 6.0+ to build the package
 - macOS 12+, iOS 15+, tvOS 15+, watchOS 8+, visionOS 1+

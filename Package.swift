@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "SyntaxInk", targets: ["SyntaxInk"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "601.0.0"),
+        .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "604.0.0"),
     ],
     targets: [
         .target(
@@ -21,6 +21,6 @@ let package = Package(
             ]
         ),
         .target(name: "SyntaxInk"),
-        .testTarget(name: "SyntaxInkTests", dependencies: ["SyntaxInk"]),
+        .testTarget(name: "SyntaxInkTests", dependencies: ["SyntaxInk", "SwiftSyntaxInk"]),
     ]
 )

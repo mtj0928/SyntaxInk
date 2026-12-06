@@ -4,16 +4,23 @@ import SwiftSyntax
 public struct AttributeHeuristicHighlightRule: SwiftSyntaxHighlightRule {
     public var configuration: SwiftTheme.Configuration
     var predefinedAttributes: [String] {
-        // Follow the official document
+        // See the Swift language reference and Swift Evolution proposals.
         // https://docs.swift.org/swift-book/documentation/the-swift-programming-language/attributes/
         [
+            "abi",
             "available",
             "backDeployed",
+            "c",
+            "concurrent",
+            "diagnose",
             "discardableResult",
             "dynamicCallable",
             "dynamicMemberLookup",
+            "export",
             "frozen",
             "GKInspectable",
+            "implementation",
+            "inline",
             "inlinable",
             "main",
             "nonobjc",
@@ -26,10 +33,15 @@ public struct AttributeHeuristicHighlightRule: SwiftSyntaxHighlightRule {
             "propertyWrapper",
             "resultBuilder",
             "requires_stored_property_inits",
+            "safe",
+            "section",
+            "specialize",
             "testable",
             "UIApplicationMain",
             "unchecked",
+            "unsafe",
             "usableFromInline",
+            "used",
             "warn_unqualified_access",
             "IBAction",
             "IBSegueAction",
